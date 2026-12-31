@@ -1,0 +1,98 @@
+[
+  {
+    "id": 1,
+    "ad": "Minecraft Tarzı Piksel Fener LED Duvar Lambası",
+    "kategori": "Dekorasyon",
+    "fiyat": 400,
+    "olcu": "150 x 150 x 190 mm",
+    "malzeme": "PLA",
+    "uretim": "2-4 iş günü",
+    "renkler": ["Siyah", "Beyaz"],
+    "gorseller": [
+      "images/urun1.jpeg",
+      "images/urun2.jpeg"
+    ]
+  },
+  {
+    "id": 2,
+    "ad": "Welcome Yazılı Kapı Süsü",
+    "kategori": "Kapı Süsü",
+    "fiyat": 320,
+    "olcu": "250 x 120 x 8 mm",
+    "malzeme": "PLA",
+    "uretim": "2-3 iş günü",
+    "renkler": ["Siyah", "Beyaz", "Altın", "Krem"],
+    "gorseller": [
+      "images/urun3.jpeg",
+      "images/urun4.jpeg"
+    ]
+  },
+  {
+    "id": 3,
+    "ad": "Duvar Süsü",
+    "kategori": "Dekorasyon",
+    "fiyat": 270,
+    "olcu": "200 x 200 x 6 mm",
+    "malzeme": "PLA",
+    "uretim": "2-3 iş günü",
+    "renkler": ["Siyah", "Beyaz", "Krem"],
+    "gorseller": [
+      "images/urun5.jpeg"
+    ]
+  },
+  {
+    "id": 4,
+    "ad": "Ejderha Çakmak Kılıfı",
+    "kategori": "Aksesuar",
+    "fiyat": 170,
+    "olcu": "Standart çakmak (~78 mm)",
+    "malzeme": "PLA+",
+    "uretim": "1-2 iş günü",
+    "renkler": ["Siyah", "Kırmızı", "Metalik Gri", "Altın"],
+    "gorseller": [
+      "images/urun6.jpeg",
+      "images/urun7.jpeg"
+    ]
+  },
+  {
+    "id": 5,
+    "ad": "Kozalak Ev Aydınlatma",
+    "kategori": "Aydınlatma",
+    "fiyat": 500,
+    "olcu": "160 x 160 x 210 mm",
+    "malzeme": "PLA",
+    "uretim": "2-4 iş günü",
+    "renkler": ["Kırık Beyaz", "Krem", "Sıcak Sarı"],
+    "gorseller": [
+      "images/urun8.jpeg",
+      "images/urun9.jpeg"
+    ]
+  },
+  {
+    "id": 6,
+    "ad": "Vazo / Kalemlik",
+    "kategori": "Organizer",
+    "fiyat": 450,
+    "olcu": "Ø 62 x 110 mm",
+    "malzeme": "PLA",
+    "uretim": "2-3 iş günü",
+    "renkler": ["Mat Siyah", "Taş Grisi", "Krem", "Beyaz"],
+    "gorseller": [
+      "images/urun10.jpeg"
+    ]
+  },
+  {
+    "id": 7,
+    "ad": "Hareketli Honda Anahtarlık",
+    "kategori": "Anahtarlık",
+    "fiyat": 100,
+    "olcu": "65 x 30 x 8 mm",
+    "malzeme": "PLA+",
+    "uretim": "1-2 iş günü",
+    "renkler": ["Kırmızı", "Siyah", "Beyaz", "Gümüş"],
+    "gorseller": [
+      "images/urun11.jpeg",
+      "images/urun12.jpeg"
+    ]
+  }
+]
