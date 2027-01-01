@@ -135,6 +135,7 @@ document.getElementById("siparis-gonder").onclick = () => {
     (s, i) => `${i + 1}. ${s.ad} | Renk: ${s.renk}${s.not ? " | Not: " + s.not : ""} | ${s.fiyat} TL`
   );
   const toplam = sepet.reduce((t, s) => t + s.fiyat, 0);
-  const mesaj = `Merhaba, sipariş vermek istiyorum:\n${satirlar.join("\n")}\nToplam: ${toplam} TL`;
-  window.open(`https://wa.me{WHATSAPP_NO}?text=${encodeURIComponent(mesaj)}`, "_blank");
+  const mesaj = `Merhaba, 3dlayeraura üzerinden sipariş vermek istiyorum:\n${satirlar.join("\n")}\nToplam: ${toplam} TL`;
+  const url = ["https://api.", "whatsapp", ".com/send?phone=", WHATSAPP_NO, "&text=", encodeURIComponent(mesaj)].join("");
+  window.open(url, "_blank");
 };
