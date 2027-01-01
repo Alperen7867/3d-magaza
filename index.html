@@ -23,7 +23,7 @@
         </svg>
         <span>@3dlayeraura</span>
       </a>
-      <a id="ust-wp-link" href="https://wa.me" target="_blank" rel="noopener" style="background:#16a34a;color:#fff;text-decoration:none;font-size:14px;font-weight:600;padding:9px 12px;border-radius:8px;">WhatsApp</a>
+      <a id="ust-wp-link" href="https://whatsapp.com" target="_blank" rel="noopener" style="background:#16a34a;color:#fff;text-decoration:none;font-size:14px;font-weight:600;padding:9px 12px;border-radius:8px;">WhatsApp</a>
       <button id="sepet-ac" type="button">Sepet (<span id="sepet-sayi">0</span>)</button>
     </div>
   </header>
@@ -65,7 +65,12 @@
 
   <script>
     const instaUrl = ["https://www.", "instagram", ".com/3dlayeraura/"].join("");
-    const wpUrl = ["https://", "wa", ".me/905015437362"].join("");
+    const wpUrl = [
+      "https://api.",
+      "whatsapp",
+      ".com/send?phone=905015437362&text=",
+      encodeURIComponent("Merhaba, 3dlayeraura ürünleri hakkında bilgi almak istiyorum.")
+    ].join("");
     document.getElementById("ust-insta-link").href = instaUrl;
     document.getElementById("alt-insta-link").href = instaUrl;
     document.getElementById("ust-wp-link").href = wpUrl;
