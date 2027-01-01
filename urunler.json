@@ -9,8 +9,8 @@
     "uretim": "2-4 iş günü",
     "renkler": ["Siyah", "Beyaz"],
     "gorseller": [
-      "images/urun1.jpeg",
-      "images/urun2.jpeg"
+      "images/Urun1.jpeg",
+      "images/Urun2.jpeg"
     ]
   },
   {
@@ -24,7 +24,7 @@
     "renkler": ["Siyah", "Beyaz", "Altın", "Krem"],
     "gorseller": [
       "images/urun3.jpeg",
-      "images/urun4.jpeg"
+      "images/Urun4.jpeg"
     ]
   },
   {
@@ -37,7 +37,7 @@
     "uretim": "2-3 iş günü",
     "renkler": ["Siyah", "Beyaz", "Krem"],
     "gorseller": [
-      "images/urun5.jpeg"
+      "images/Urun5.jpeg"
     ]
   },
   {
@@ -50,8 +50,8 @@
     "uretim": "1-2 iş günü",
     "renkler": ["Siyah", "Kırmızı", "Metalik Gri", "Altın"],
     "gorseller": [
-      "images/urun6.jpeg",
-      "images/urun7.jpeg"
+      "images/Urun6.jpeg",
+      "images/Urun7.jpeg"
     ]
   },
   {
@@ -64,8 +64,8 @@
     "uretim": "2-4 iş günü",
     "renkler": ["Kırık Beyaz", "Krem", "Sıcak Sarı"],
     "gorseller": [
-      "images/urun8.jpeg",
-      "images/urun9.jpeg"
+      "images/Urun8.jpeg",
+      "images/Urun9.jpeg"
     ]
   },
   {
@@ -78,7 +78,7 @@
     "uretim": "2-3 iş günü",
     "renkler": ["Mat Siyah", "Taş Grisi", "Krem", "Beyaz"],
     "gorseller": [
-      "images/urun10.jpeg"
+      "images/Urun10.jpeg"
     ]
   },
   {
@@ -91,8 +91,8 @@
     "uretim": "1-2 iş günü",
     "renkler": ["Kırmızı", "Siyah", "Beyaz", "Gümüş"],
     "gorseller": [
-      "images/urun11.jpeg",
-      "images/urun12.jpeg"
+      "images/Urun11.jpeg",
+      "images/Urun12.jpeg"
     ]
   }
 ]
