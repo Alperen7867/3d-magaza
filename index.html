@@ -15,7 +15,7 @@
       <h1>3dlayeraura</h1>
     </div>
     <div class="ust-sag">
-      <a class="ust-insta" href="https://instagram.com" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:6px;background:#dc2626;color:#fff;text-decoration:none;font-size:14px;font-weight:600;padding:9px 12px;border-radius:8px;">
+      <a id="ust-insta-link" class="ust-insta" href="https://instagram.com" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:6px;background:#dc2626;color:#fff;text-decoration:none;font-size:14px;font-weight:600;padding:9px 12px;border-radius:8px;">
         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
           <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
           <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
@@ -23,7 +23,7 @@
         </svg>
         <span>@3dlayeraura</span>
       </a>
-      <a href="https://wa.me" target="_blank" rel="noopener" style="background:#16a34a;color:#fff;text-decoration:none;font-size:14px;font-weight:600;padding:9px 12px;border-radius:8px;">WhatsApp</a>
+      <a id="ust-wp-link" href="https://wa.me" target="_blank" rel="noopener" style="background:#16a34a;color:#fff;text-decoration:none;font-size:14px;font-weight:600;padding:9px 12px;border-radius:8px;">WhatsApp</a>
       <button id="sepet-ac" type="button">Sepet (<span id="sepet-sayi">0</span>)</button>
     </div>
   </header>
@@ -44,7 +44,7 @@
     <p><strong>3dlayeraura</strong> — Siparişe özel 3D baskı ürünler</p>
     <p>
       Instagram:
-      <a href="https://instagram.com" target="_blank" rel="noopener">@3dlayeraura</a>
+      <a id="alt-insta-link" href="https://instagram.com" target="_blank" rel="noopener">@3dlayeraura</a>
     </p>
     <p class="alt-not" style="color:#ffffff;font-weight:700;font-size:15px;line-height:1.6;max-width:760px;margin:12px auto 0;">
       Modellerimizin tamamı isteğinize göre kişiselleştirilebilir; renk, isim/yazı ve ölçü tercihlerine göre üretim yapılır.
@@ -63,6 +63,13 @@
     <button id="siparis-gonder" class="ana-buton" type="button">WhatsApp ile Sipariş Ver</button>
   </aside>
 
+  <script>
+    const instaUrl = ["https://www.", "instagram", ".com/3dlayeraura/"].join("");
+    const wpUrl = ["https://", "wa", ".me/905015437362"].join("");
+    document.getElementById("ust-insta-link").href = instaUrl;
+    document.getElementById("alt-insta-link").href = instaUrl;
+    document.getElementById("ust-wp-link").href = wpUrl;
+  </script>
   <script src="app.js"></script>
 </body>
 </html>
